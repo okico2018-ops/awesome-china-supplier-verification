@@ -1,6 +1,6 @@
 # Awesome China Supplier Verification & Factory Audit
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-china-supplier-verification?style=social)](https://github.com/sasharun/awesome-china-supplier-verification) ![Last update](https://img.shields.io/badge/last%20update-2026--07-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-china-supplier-verification?style=social)](https://github.com/sasharun/awesome-china-supplier-verification) ![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)
 
 > A practical shortlist for overseas importers, procurement managers, sourcing agents, and Amazon/DTC sellers who need to **verify a China supplier** before wiring money. Covers Chinese factory audit options, supplier verification tools, business-registry checks, customs data, third-party inspection, and due diligence steps that actually catch fake factories and traders posing as manufacturers.
 
@@ -72,8 +72,8 @@ This is the spine of supplier verification. If the legal entity is wrong, everyt
 - [Dun & Bradstreet (D&B)](https://www.dnb.com) — International credit reports and D-U-N-S numbers; what many HQ risk teams require for approved-vendor lists. Paid, slower, globally recognized.
 - [China Judgments Online](https://wenshu.court.gov.cn) — Official court judgment database. Search the company name for contract disputes and lawsuits — free and underused by foreign buyers.
 - [China Enforcement Information (zxgk)](https://zxgk.court.gov.cn) — Check if the company or legal rep is a dishonest judgment debtor ("laolai"). Harder signal than a clean business license.
-- [Alibaba Verified Supplier](https://seller.alibaba.com/tw-new/lp/verified-supplier) — Platform-run on-site verification (often with SGS/TÜV/Intertek). Helpful filter; still not independent due diligence.
-- [FactoryBase](https://factorybase.ai) — Free verification database of Chinese factories: one page per factory with business-registry data, certifications, products and export records, searchable by category and readable by AI search (ChatGPT/Claude). Free to browse; you pay only for deeper verification.
+- [Alibaba Verified Supplier](https://seller.alibaba.com/verified-supplier) — Alibaba's paid membership tier for suppliers: on-site verification by a third-party inspection company, with the report visible to buyers. Helpful filter; still not independent due diligence.
+- [FactoryBase](https://factorybase.ai) — Supplier-intelligence database of Chinese factories, free for buyers (5 scans a day, email unlocks more); dossiers are compiled independently, not self-submitted, and factories can pay for a separate Verified badge. ⚠️ Built by ModalCube, the maintainer of this list, so cross-check it like any other source.
 
 ---
 
@@ -97,8 +97,8 @@ Supplier-issued test reports are marketing. Independent inspectors are the bill 
 - [Bureau Veritas](https://www.bureauveritas.com) — French inspection group strong on factory and social-compliance audits; frequent requirement in big-brand supply chains.
 - [Intertek](https://www.intertek.com) — Major testing/certification house; deep coverage in electronics, textiles, and toys.
 - [TÜV Rheinland](https://www.tuv.com) — German certification body; natural fit when EU standards (CE, energy labels, etc.) are on the line.
-- [QIMA](https://www.qima.com) — Formerly AsiaInspection; Asia-focused inspections and factory audits at lower entry prices than the "big four" — common for first orders and mid-size buyers.
-- [AsiaInspection heritage note](https://www.qima.com/about-us) — Same org under the QIMA brand; older SOWs or supplier emails may still say AsiaInspection.
+- [QIMA](https://www.qima.com) — Formerly AsiaInspection; Asia-founded inspection, testing and factory-audit provider — a common pick for first orders and mid-size buyers. Get quotes from several firms.
+- [AsiaInspection heritage note](https://www.qima.com/about) — QIMA launched in Hong Kong in 2005 as AsiaInspection (per its About page); older SOWs or supplier emails may still use that name.
 
 ---
 
@@ -119,11 +119,11 @@ Platform labels lie. Traders often list as "Manufacturer." You want primary prod
 
 Sample quality is a sales tool. Bulk quality is what you get paid on. Lock a golden sample and inspect before the container leaves.
 
-- [QIMA product inspection](https://www.qima.com/quality-control-services/product-inspection) — Book AQL-based during-production or pre-shipment inspection against your golden sample and written specs.
+- [QIMA product inspection](https://www.qima.com/consumer-products/product-inspections) — Book AQL-based during-production or pre-shipment inspection against your golden sample and written specs.
 - [SGS product inspection](https://www.sgs.com/en/services/product-inspection) — PSI and loading supervision when the order value or brand risk justifies the fee.
-- [Bureau Veritas consumer products](https://www.bureauveritas.com/en/consumer-products-services) — Lab testing plus inspection when retail or regulated markets are involved.
+- [Bureau Veritas consumer products](https://group.bureauveritas.com/industries/consumer-products-retail) — Lab testing plus inspection when retail or regulated markets are involved.
 - [Intertek quality assurance](https://www.intertek.com/quality-assurance/) — Inspection and testing programs tied to retailer programs and safety standards.
-- [ISO 2859 / AQL overview (ISO)](https://www.iso.org) — Reference the sampling standard your inspector will use so "AQL 2.5" means the same thing to both sides.
+- [QIMA AQL guide and calculator](https://www.qima.com/aql-acceptable-quality-limit) — Explains the ISO 2859-based sampling your inspector will use, so "AQL 2.5" means the same thing to both sides.
 
 Practical rule: approve a sealed golden sample in writing, put critical dimensions and materials on the PO, and never skip pre-shipment on the first two bulk orders.
 
@@ -237,4 +237,16 @@ This list is dedicated to the public domain under **CC0 1.0**. Use, copy, modify
 
 ---
 
-Maintained by a team that builds factory websites — [ModalCube](https://modalcube.com).
+## Are you a Chinese factory?
+
+This list is for buyers. If you are on the other side — a manufacturer who wants overseas buyers to find and verify you — [ModalCube](https://modalcube.com/waimao-jianzhan?utm_source=github&utm_medium=readme&utm_campaign=awesome-china-supplier-verification) (Guangzhou) builds export websites. Prices below are from its [public price page](https://modalcube.com/jiage?utm_source=github&utm_medium=readme&utm_campaign=awesome-china-supplier-verification), checked 2026-12-11, in RMB, tax included:
+
+| Service | Price / timing |
+|---|---|
+| Standard export website (English, source code delivered, first year of FactoryBase Verified included) | 15,000 RMB, about 4 weeks after materials are complete |
+| Technical fixes on an existing site (indexing, speed, robots, sitemap) | 3,800 RMB, one-off |
+| Google SEO, basic tier | 2,000 RMB/month, cancel anytime |
+
+Free first step: [check how your site shows up on Google](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-china-supplier-verification). Contact: qigaoxin@modalcube.com · WeChat gav1nq.
+
+Sister lists (Chinese): [awesome-china-supplier-sourcing](https://github.com/sasharun/awesome-china-supplier-sourcing) · [awesome-gongchang-website](https://github.com/sasharun/awesome-gongchang-website)
